@@ -14,9 +14,17 @@ the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 3043—
 
 
 ### COHERENCER: Solving the problem of incoherence in SOILIE
-[Coherence in the Visual Imagination] (https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
+[Coherence in the Visual Imagination](https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
 
 Vertolli, M.O., Kelly, M.A., & Davies, J. (2018). Coherence in the visual imagination. *Cognitive Science*. 43(3): 885—917.
+
+[Coherence in the Visual Imagination Local Hill Search Outperforms Thagard’s Connectionist Model](https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination%20Local%20Hill%20Search%20Outperforms%20Thagard%E2%80%99s%20Connectionist%20Model.pdf)
+
+Vertolli, M. O. & Davies, J. (2014). Coherence in the visual imagination: Local hill search outperforms Thagard’s connectionist model. *Proceedings of the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 1676—1681.
+
+[Visual Imagination in Context Retrieving a Coherent Set of Labels with Coherencer](https://github.com/githubjimmyd/soilie/blob/master/Publications/Visual%20Imagination%20in%20Context%20Retrieving%20a%20Coherent%20Set%20of%20Labels%20with%20Coherencer.pdf)
+
+Vertolli, M. O. & Davies, J. (2013). Visual imagination in context: Retrieving a coherent set of labels with Coherencer. In R. West & T. Stewart (eds.), *Proceedings of the 12th International Conference on Cognitive Modeling*, Ottawa: Carleton University. 263— 268.
 
 
 ### Theoretical Discussion on the Role of AI in Cognitive Science
@@ -26,10 +34,14 @@ Davies, J. & Francis, A. G. (2013). The role of artificial intelligence research
 cognitive science. In R. West & T. Stewart (eds.), *Proceedings of the 12th International
 Conference on Cognitive Modeling*, Ottawa: Carleton University. 439—444. 
 
+### The ESP Game, Peekaboom, LabelMe
+
+[Labeling Images with a Computer Game](https://github.com/githubjimmyd/soilie/blob/master/Publications/Labeling%20Images%20with%20a%20Computer%20Game.pdf)
+
+Von Ahn, L., and Dabbish, L. (2004). "Labeling Images with a Computer Game." In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*. ACM.pp.319-326
+
+[Peekaboom: A Game for Locating Objects in Images](https://github.com/githubjimmyd/soilie/blob/master/Publications/Peekaboom%20A%20Game%20for%20Locating%20Objects%20in%20Images.pdf)
+
+Von Ahn, L., Liu,R., and Blum,M.(2006)."Peekaboom: A Game for Locating Objects in Images". In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*.ACM.pp.55-64
 
 
-
-
-### The ESP Game
-
-* [ESp Game](https://github.com/NicValentine/githubtest/blob/master/folder_test/Labeling%20Images%20with%20a%20Computer%20Game.pdf)
