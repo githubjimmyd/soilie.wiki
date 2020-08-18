@@ -7,6 +7,7 @@ of 2D imagination. In R. West & T. Stewart (eds.), *Proceedings of the 12th Inte
 Conference on Cognitive Modeling* , Ottawa: Carleton University. 95—100. 
 
 [Theoretical Assessment of the SOILIE Model of the Human Imagination](https://github.com/githubjimmyd/soilie/blob/master/Publications/Theoretical%20Assessment%20of%20the%20SOILIE%20Model%20of%20the%20Human%20Imagination.pdf)
+
 Vertolli, M. O., Breault, V., Ouellet, S., Somers, S. Gagné, J., & Davies, J. (2014).
 Theoretical assessment of the SOILIE model of the human imagination. *Proceedings of
 the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 3043—3048. 
