@@ -2,4 +2,4 @@
 
 * [Home](https://github.com/githubjimmyd/soilie/wiki)
 * [Installation & Running SOILIE](https://github.com/githubjimmyd/soilie/wiki/Installing-&-Running-SOILIE)
-* [Relevant Publications](https://github.com/NicValentine/githubtest/wiki/Relevant-Publications)
+* [Relevant Publications](https://github.com/githubjimmyd/soilie/wiki/Relevant-Publications)
