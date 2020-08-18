@@ -18,6 +18,13 @@ the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 3043—
 
 
 ### Theoretical Discussion on the Role of AI in Cognitive Science
+[The Role of Artificial Intelligence Research Methods in Cognitive Science](https://github.com/githubjimmyd/soilie/blob/master/Publications/The%20Role%20of%20Artificial%20Intelligence%20Research%20Methods%20in%20Cognitive%20Science.pdf)
+Davies, J. & Francis, A. G. (2013). The role of artificial intelligence research methods in
+cognitive science. In R. West & T. Stewart (eds.), *Proceedings of the 12th International
+Conference on Cognitive Modeling*, Ottawa: Carleton University. 439—444. 
+
+
+
 
 
 ### The ESP Game
