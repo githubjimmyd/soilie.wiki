@@ -44,4 +44,6 @@ Von Ahn, L., and Dabbish, L. (2004). "Labeling Images with a Computer Game." In 
 
 Von Ahn, L., Liu,R., and Blum,M.(2006)."Peekaboom: A Game for Locating Objects in Images". In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems*.ACM.pp.55-64
 
+[LabelMe: a database and web-based tool for image annotation](https://github.com/githubjimmyd/soilie/blob/master/Publications/LabelMe%20a%20database%20and%20web-based%20tool%20for%20image%20annotation.pdf)
 
+Russel,B.C., Torralba,A., Murphy,K., Freeman,W.,(2008), LabelMe: a database and web-based tool for image annotation, *International Journal of Computer Vision, vol.77(1-3).
