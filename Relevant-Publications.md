@@ -14,7 +14,7 @@ the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 3043—
 
 
 ### COHERENCER: Solving the problem of incoherence in SOILIE
-[Coherence in the Visual Imagination (https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
+[Coherence in the Visual Imagination] (https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
 
 Vertolli, M.O., Kelly, M.A., & Davies, J. (2018). Coherence in the visual imagination. *Cognitive Science*. 43(3): 885—917.
 
