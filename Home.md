@@ -1,4 +1,4 @@
-# Welcome to the SOILIE Wiki! -  will be re-edited, some areas require more clarification/better wording, need to mention modules. 
+# Welcome to the SOILIE Wiki!
 
 ## What is SOILIE? 
 The Science of Imagination Laboratory Imagination Engine [SOILIE](https://github.com/githubjimmyd/soilie/blob/master/Publications/SOILIE%20A%20Computational%20Model%20of%202D%20Visual%20Imagination.pdf) is a program designed to cognitively model 2D visual images that resemble human imaginings given the same input. The goal of the _Science of Imagination Labratory_ is to understand how people generate visual scenes in their heads and to understand it well enough to replicate it with computer software. SOILIE is composed of multiple modules (The Oracle of Objects, Visuo, Renderer, Coherencer) and databases (The Esp Game, Peekaboom, Wordnet, LabelMe) that together take an initial query and generate a rendered image of a 2D scene depicting the initial query and several semantically related objects along with it.  For example, the query "dog" would retrieve an image of a dog, but also several associated co-occurring images of objects such as "leash", "man", and "tree". 
