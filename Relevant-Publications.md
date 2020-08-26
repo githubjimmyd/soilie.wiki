@@ -22,7 +22,7 @@ Davies, J. & Gagné, J. (2010). Estimating quantitative magnitudes using semanti
 Somers, S., Gagné, J., Astudillo, C., & Davies, J. (2011). Using semantic similarity to predict angle and distance of objects in images. *Proceedings of the 8th ACM Conference on Creativity & Cognition* (pp. 217-222). Atlanta, GA.
 
 
-### COHERENCER
+### Coherencer
 [Coherence in the Visual Imagination](https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
 
 Vertolli, M.O., Kelly, M.A., & Davies, J. (2018). Coherence in the visual imagination. *Cognitive Science*. 43(3): 885—917.
