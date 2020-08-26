@@ -12,6 +12,15 @@ Vertolli, M. O., Breault, V., Ouellet, S., Somers, S. Gagné, J., & Davies, J. (
 Theoretical assessment of the SOILIE model of the human imagination. *Proceedings of
 the 36th Annual Meeting of the Cognitive Science Society (CogSci-2014)*. 3043—3048. 
 
+### Visuo
+[Estimating Quantitative Magnitudes Using Semantic Similarity](https://github.com/githubjimmyd/soilie/blob/master/Publications/Estimating%20Quantitative%20Magnitudes%20Using%20Semantic%20Similarity%20-%202010.pdf)
+
+Davies, J. & Gagné, J. (2010). Estimating quantitative magnitudes using semantic similarity. *The American Association for Artificial Intelligence workshop on Visual Representations and Reasoning (AAAI-10-VRR)*, 14-19.
+
+[Using Semantic Similarity to Predict Angle and Distance of Objects in Images](https://github.com/githubjimmyd/soilie/blob/master/Publications/Using%20semantic%20similarity%20to%20predict%20angle%20and%20distance%20of%20objects%20in%20images%20-%202011.pdf)
+
+Somers, S., Gagné, J., Astudillo, C., & Davies, J. (2011). Using semantic similarity to predict angle and distance of objects in images. *Proceedings of the 8th ACM Conference on Creativity & Cognition* (pp. 217-222). Atlanta, GA.
+
 
 ### COHERENCER
 [Coherence in the Visual Imagination](https://github.com/githubjimmyd/soilie/blob/master/Publications/Coherence%20in%20the%20Visual%20Imagination.pdf)
@@ -26,14 +35,6 @@ Vertolli, M. O. & Davies, J. (2014). Coherence in the visual imagination: Local 
 
 Vertolli, M. O. & Davies, J. (2013). Visual imagination in context: Retrieving a coherent set of labels with Coherencer. In R. West & T. Stewart (eds.), *Proceedings of the 12th International Conference on Cognitive Modeling*, Ottawa: Carleton University. 263— 268.
 
-
-### Theoretical Discussion on the Role of AI in Cognitive Science
-[The Role of Artificial Intelligence Research Methods in Cognitive Science](https://github.com/githubjimmyd/soilie/blob/master/Publications/The%20Role%20of%20Artificial%20Intelligence%20Research%20Methods%20in%20Cognitive%20Science.pdf)
-
-Davies, J. & Francis, A. G. (2013). The role of artificial intelligence research methods in
-cognitive science. In R. West & T. Stewart (eds.), *Proceedings of the 12th International
-Conference on Cognitive Modeling*, Ottawa: Carleton University. 439—444. 
-
 ### The ESP Game, Peekaboom, LabelMe
 
 [Labeling Images with a Computer Game](https://github.com/githubjimmyd/soilie/blob/master/Publications/Labeling%20Images%20with%20a%20Computer%20Game.pdf)
@@ -47,3 +48,10 @@ Von Ahn, L., Liu,R., and Blum,M.(2006)."Peekaboom: A Game for Locating Objects i
 [LabelMe: a database and web-based tool for image annotation](https://github.com/githubjimmyd/soilie/blob/master/Publications/LabelMe%20a%20database%20and%20web-based%20tool%20for%20image%20annotation.pdf)
 
 Russel,B.C., Torralba,A., Murphy,K., Freeman,W.,(2008), LabelMe: a database and web-based tool for image annotation, *International Journal of Computer Vision, vol.77(1-3).
+
+### Theoretical Discussion on the Role of AI in Cognitive Science
+[The Role of Artificial Intelligence Research Methods in Cognitive Science](https://github.com/githubjimmyd/soilie/blob/master/Publications/The%20Role%20of%20Artificial%20Intelligence%20Research%20Methods%20in%20Cognitive%20Science.pdf)
+
+Davies, J. & Francis, A. G. (2013). The role of artificial intelligence research methods in
+cognitive science. In R. West & T. Stewart (eds.), *Proceedings of the 12th International
+Conference on Cognitive Modeling*, Ottawa: Carleton University. 439—444. 
